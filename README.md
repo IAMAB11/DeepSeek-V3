@@ -37,9 +37,10 @@
 4. [Evaluation Results](#4-evaluation-results)
 5. [Chat Website & API Platform](#5-chat-website--api-platform)
 6. [How to Run Locally](#6-how-to-run-locally)
-7. [License](#7-license)
-8. [Citation](#8-citation)
-9. [Contact](#9-contact)
+7. [Package Installation](#7-package-installation)
+8. [License](#8-license)
+9. [Citation](#9-citation)
+10. [Contact](#10-contact)
 
 
 ## 1. Introduction
@@ -341,10 +342,64 @@ In collaboration with the AMD team, we have achieved Day-One support for AMD GPU
 The [MindIE](https://www.hiascend.com/en/software/mindie) framework from the Huawei Ascend community has successfully adapted the BF16 version of DeepSeek-V3. For step-by-step guidance on Ascend NPUs, please follow the [instructions here](https://modelers.cn/models/MindIE/deepseekv3).
 
 
-## 7. License
+## 7. Package Installation
+
+DeepSeek-V3 can be installed as a Python package for use in other repositories and applications. This enables easy integration of the inference components into your own projects.
+
+### Installation Methods
+
+**Install from source (development):**
+```bash
+git clone https://github.com/IAMAB11/DeepSeek-V3.git
+cd DeepSeek-V3
+pip install -e .
+```
+
+**Install directly from GitHub:**
+```bash
+pip install git+https://github.com/IAMAB11/DeepSeek-V3.git
+```
+
+**Build and install wheel:**
+```bash
+python -m pip install build
+python -m build --wheel
+pip install dist/deepseek_v3_inference-1.0.0-py3-none-any.whl
+```
+
+### Usage in Your Repository
+
+Once installed, you can import and use DeepSeek-V3 components:
+
+```python
+import json
+from inference import ModelArgs, Transformer
+
+# Load configuration
+with open('config.json') as f:
+    config = json.load(f)
+
+# Initialize model
+model_args = ModelArgs(**config)
+model = Transformer(model_args)
+```
+
+### Documentation
+
+- **[INSTALL.md](INSTALL.md)** - Detailed installation guide with troubleshooting
+- **[EXAMPLES.md](EXAMPLES.md)** - Usage examples and integration patterns
+
+### Requirements
+
+- Python 3.10 or higher
+- Linux operating system (Mac and Windows are not supported)
+- Dependencies: torch==2.4.1, triton==3.0.0, transformers==4.46.3, safetensors==0.4.5
+
+
+## 8. License
 This code repository is licensed under [the MIT License](LICENSE-CODE). The use of DeepSeek-V3 Base/Chat models is subject to [the Model License](LICENSE-MODEL). DeepSeek-V3 series (including Base and Chat) supports commercial use.
 
-## 8. Citation
+## 9. Citation
 ```
 @misc{deepseekai2024deepseekv3technicalreport,
       title={DeepSeek-V3 Technical Report}, 
@@ -357,5 +412,5 @@ This code repository is licensed under [the MIT License](LICENSE-CODE). The use 
 }
 ```
 
-## 9. Contact
+## 10. Contact
 If you have any questions, please raise an issue or contact us at [service@deepseek.com](service@deepseek.com).
