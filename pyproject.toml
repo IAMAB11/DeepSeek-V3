@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepseek-v3-inference"
+version = "1.0.0"
+description = "DeepSeek-V3: A Mixture-of-Experts language model with 671B parameters"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE-CODE", "LICENSE-MODEL"]
+authors = [
+    {name = "DeepSeek-AI", email = "service@deepseek.com"}
+]
+keywords = ["deepseek", "transformer", "language-model", "moe", "inference"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "torch==2.4.1",
+    "triton==3.0.0",
+    "transformers==4.46.3",
+    "safetensors==0.4.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/deepseek-ai/DeepSeek-V3"
+Documentation = "https://github.com/deepseek-ai/DeepSeek-V3/blob/main/README.md"
+Repository = "https://github.com/deepseek-ai/DeepSeek-V3"
+Issues = "https://github.com/deepseek-ai/DeepSeek-V3/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["inference", "inference.*"]
+
+[tool.setuptools.package-data]
+inference = ["configs/*.json", "requirements.txt"]

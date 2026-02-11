@@ -1,0 +1,22 @@
+# Include essential documentation
+include README.md
+include README_WEIGHTS.md
+include LICENSE-CODE
+include LICENSE-MODEL
+
+# Include configuration files
+recursive-include inference/configs *.json
+
+# Include requirements
+include inference/requirements.txt
+
+# Exclude unnecessary files
+global-exclude __pycache__
+global-exclude *.py[co]
+global-exclude .DS_Store
+global-exclude .git*
+exclude .gitignore
+
+# Exclude build and test artifacts
+prune .github
+prune figures
