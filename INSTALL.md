@@ -10,7 +10,7 @@ For development or when you want to modify the code:
 
 ```bash
 # Clone the repository
-git clone https://github.com/IAMAB11/DeepSeek-V3.git
+git clone https://github.com/deepseek-ai/DeepSeek-V3.git
 cd DeepSeek-V3
 
 # Install in editable mode
@@ -23,7 +23,7 @@ Build and install the wheel package:
 
 ```bash
 # Clone the repository
-git clone https://github.com/IAMAB11/DeepSeek-V3.git
+git clone https://github.com/deepseek-ai/DeepSeek-V3.git
 cd DeepSeek-V3
 
 # Build the wheel
@@ -39,7 +39,7 @@ pip install dist/deepseek_v3_inference-1.0.0-py3-none-any.whl
 You can install directly from the GitHub repository:
 
 ```bash
-pip install git+https://github.com/IAMAB11/DeepSeek-V3.git
+pip install git+https://github.com/deepseek-ai/DeepSeek-V3.git
 ```
 
 ## System Requirements

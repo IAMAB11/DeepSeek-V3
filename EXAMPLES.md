@@ -51,7 +51,7 @@ Here's how you might use DeepSeek-V3 as a dependency in your own project:
 ### 1. Add to requirements.txt
 
 ```
-deepseek-v3-inference @ git+https://github.com/IAMAB11/DeepSeek-V3.git
+deepseek-v3-inference @ git+https://github.com/deepseek-ai/DeepSeek-V3.git
 ```
 
 ### 2. Create a wrapper class

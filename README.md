@@ -350,14 +350,14 @@ DeepSeek-V3 can be installed as a Python package for use in other repositories a
 
 **Install from source (development):**
 ```bash
-git clone https://github.com/IAMAB11/DeepSeek-V3.git
+git clone https://github.com/deepseek-ai/DeepSeek-V3.git
 cd DeepSeek-V3
 pip install -e .
 ```
 
 **Install directly from GitHub:**
 ```bash
-pip install git+https://github.com/IAMAB11/DeepSeek-V3.git
+pip install git+https://github.com/deepseek-ai/DeepSeek-V3.git
 ```
 
 **Build and install wheel:**
